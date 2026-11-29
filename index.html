@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All A to Z Ultimate AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;background:#0f0f0f;color:white;text-align:center;margin:0;padding:20px}
+h1{font-size:32px;color:#00ffcc}
+p{color:#ccc}
+.box{background:#1e1e1e;padding:20px;margin:15px;border-radius:15px}
+a{color:#00ffcc;text-decoration:none;font-weight:bold}
+button{background:#00ffcc;border:none;padding:12px 25px;border-radius:10px;font-size:16px;font-weight:bold}
+input{padding:12px;width:80%;border-radius:10px;border:none;margin:10px}
+</style>
+</head>
+<body>
+<h1>🤖 ALL A TO Z<br>ULTIMATE AI</h1>
+<p>Sab Kuch Ek Jagah - Free AI Tools</p>
+
+<div class="box">
+<h2>💬 AI Chat</h2>
+<input id="q" placeholder="Kuch bhi pucho...">
+<br><button onclick="ask()">Ask AI</button>
+<p id="ans"></p>
+</div>
+
+<div class="box">
+<h2>🔥 Popular Tools</h2>
+<p>✍️ Text Generator<br>🖼️ Image Ideas<br>🎥 Video Script<br>📱 Caption Maker<br>🎵 Song Lyrics</p>
+</div>
+
+<div class="box">
+<h2>📲 Follow Karo</h2>
+<a href="https://instagram.com/___bad_joseph_01__">@___bad_joseph_01__</a>
+</div>
+
+<script>
+function ask(){
+let q=document.getElementById('q').value;
+document.getElementById('ans').innerText="Tumne pucha: "+q+" | AI jawaab de raha hai... Ye demo version hai, jald full AI aayega!";
+}
+</script>
+</body>
+</html>
